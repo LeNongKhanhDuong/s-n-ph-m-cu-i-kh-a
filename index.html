@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Blog</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="resigter.html">
+  <style>
+    body,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: "Raleway", sans-serif
+    }
+  </style>
+</head>
+
+<body class="w3-duong4 w3-content" style="max-width:1600px">
+
+  <nav class="w3-sidebar w3-collapse w3-duong3 w3-animate-left" style="z-index:3;width:300px;" id="mySidebar"><br>
+    <div class="w3-container">
+      <a href="#" onclick="w3_close()" class="w3-hide-large w3-right w3-jumbo w3-padding w3-hover-grey"
+        title="close menu">
+        <i class="fa fa-remove"></i>
+      </a>
+      <img src="" style="width:45%;" class="w3-circle w3-border"><br><br>
+      <h4><b>Tài khoản: 
+        <span id="loggedInUser" class="w3-text-teal">Khách</span>
+      </b></h4>
+      <p class="w3-text-grey">Chào mừng!</p>
+    </div>
+    <div class="w3-bar-block">
+      <a href="/contents/index.html" onclick="w3_close()" class="w3-bar-item w3-button w3-padding w3-text-teal"><i
+          class="fa fa-th-large fa-fw w3-margin-right"></i>Trang chủ</a>
+      <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-padding"><i
+          class="fa fa-envelope fa-fw w3-margin-right"></i>Liên Hệ</a>
+      <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button w3-padding"><i
+          class="fa fa-user fa-fw w3-margin-right"></i>Thông Tin web</a>
+    </div>
+    <div class="w3-panel w3-large">
+      <i class="fa fa-facebook-official w3-hover-opacity"></i>
+      <i class="fa fa-instagram w3-hover-opacity"></i>
+      <i class="fa fa-snapchat w3-hover-opacity"></i>
+      <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+      <i class="fa fa-twitter w3-hover-opacity"></i>
+      <i class="fa fa-linkedin w3-hover-opacity"></i>
+    </div>
+  </nav>
+
+
+  <div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer"
+    title="close side menu" id="myOverlay"></div>
+
+  <div class="w3-main" style="margin-left:300px">
+
+    <header id="portfolio">
+      <a href="#"><img src="/bb9608bb69393761bb61e43422016d37.jpg" style="width:65px;"
+          class="w3-circle w3-right w3-margin w3-hide-large w3-hover-opacity"></a>
+      <span class="w3-button w3-hide-large w3-xxlarge w3-hover-text-grey" onclick="w3_open()"><i
+          class="fa fa-bars"></i></span>
+      <div class="w3-container">
+        <h1 class="w3-duong1 w3-tag w3-round-large w3-padding"><b>TIN TỨC CÔNG NGHỆ</b></h1>
+        <div class="w3-section w3-bottombar w3-padding-16">
+          <span class="w3-margin-right">Filter:</span>
+          <button class="w3-button w3-duong1">ALL</button>
+          <button class="w3-button w3-duong3"><i class="fa fa-diamond w3-margin-right"></i>Tech</button>
+          <button class="w3-button w3-duong3 w3-hide-small"><i class="fa fa-photo w3-margin-right"></i>Ảnh</button>
+          <button class="w3-button w3-duong3 w3-hide-small"><i class="fa fa-map-pin w3-margin-right"></i>Sự kiện</button>
+        </div>
+      </div>
+    </header>
+    
+    <div class="w3-container w3-margin-top" style="max-width: 900px; margin: auto;">
+      
+      <!-- *** KHỐI 1: BÀI VIẾT MẪU (ĐƯA LÊN TRÊN CÙNG) *** -->
+      <div class="w3-row-padding w3-container">
+            <div class="w3-third w3-container w3-margin-bottom" onclick="mobaiviet(0)">
+                <img src="https://placehold.co/300x200/5233FF/FFFFFF?text=Article+1" alt="Article 1" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 1</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+            <div class="w3-third w3-container w3-margin-bottom" onclick="mobaiviet(1)">
+                <img src="https://placehold.co/300x200/964B00/FFFFFF?text=Article+2" alt="Article 2" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 2</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+            <div class="w3-third w3-container" onclick="mobaiviet(2)">
+                <img src="https://placehold.co/300x200/1E88E5/FFFFFF?text=Article+3" alt="Article 3" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 3</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w3-row-padding w3-container">
+            <div class="w3-third w3-container w3-margin-bottom" onclick="mobaiviet(3)">
+                <img src="https://placehold.co/300x200/FF5733/FFFFFF?text=Article+4" alt="Article 4" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 4</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+            <div class="w3-third w3-container w3-margin-bottom" onclick="mobaiviet(4)">
+                <img src="https://placehold.co/300x200/33FF57/FFFFFF?text=Article+5" alt="Article 5" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 5</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+            <div class="w3-third w3-container" onclick="mobaiviet(5)">
+                <img src="https://placehold.co/300x200/3357FF/FFFFFF?text=Article+6" alt="Article 6" style="width:100%" class="w3-hover-opacity">
+                <div class="w3-container w3-duong3">
+                    <p><b>Tiêu đề bài 6</b></p>
+                    <p>Click để xem thêm...</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- *** KHỐI 2: Hộp đăng bài *** -->
+      <div class="post-creator"> 
+        <h2>Bạn đang nghĩ gì?</h2>
+        <textarea id="postContent" placeholder="Nhập nội dung bài viết của bạn..."></textarea>
+        <div class="w3-section">
+            <label for="postImageInput" class="w3-button w3-duong3" style="cursor: pointer;">
+                <i class="fa fa-camera"></i> Chọn ảnh
+            </label>
+            <input type="file" id="postImageInput" accept="image/*" style="display: none;">
+            <div id="imagePreviewContainer">
+                <img id="imagePreview" src="#" alt="Image Preview">
+            </div>
+        </div>
+        <button id="postButton" class="w3-button w3-round">Đăng bài</button>
+      </div>
+
+      <!-- *** KHỐI 3: DÒNG THỜI GIAN *** -->
+      <div class="timeline-header" style="clear: both;">
+        <h3>Dòng thời gian (Bài đăng mới nhất của người dùng)</h3>
+      </div>
+      <div id="timeline" class="timeline">
+        <!-- Bài viết mới sẽ được hiển thị ở đây bởi JavaScript -->
+      </div>
+      
+    </div>
+
+
+    <div class="w3-center w3-padding-32">
+      <div class="w3-bar">
+        <a href="#" class="w3-bar-item w3-button w3-hover-black">&laquo;</a>
+        <a href="#" class="w3-bar-item w3-duong1 w3-button">1</a>
+        <a href="#" class="w3-bar-item w3-button w3-hover-black">2</a>
+        <a href="#" class="w3-bar-item w3-button w3-hover-black">3</a>
+        <a href="#" class="w3-bar-item w3-button w3-hover-black">4</a>
+        <a href="#" class="w3-bar-item w3-button w3-hover-black">&raquo;</a>
+      </div>
+    </div>
+
+
+    <div class="w3-container w3-padding-large w3-duong4">
+      <h4 id="contact"><b>Liên hệ / Đăng nhập</b></h4>
+      <div class="w3-row-padding w3-center w3-padding-24" style="margin:0 -16px">
+        <div class="w3-third w3-duong3">
+          <p><i class="fa fa-envelope w3-xxlarge w3-duong3"></i></p>
+          <p>email@email.com</p>
+        </div>
+        <div class="w3-third w3-duong2">
+          <p><i class="fa fa-map-marker w3-xxlarge w3-duong2 "></i></p>
+          <p>Ở đâu đó tại Việt Nam</p>
+        </div>
+        <div class="w3-third w3-duong3">
+          <p><i class="fa fa-phone w3-xxlarge w3-duong3"></i></p>
+          <p>12345678</p>
+        </div>
+      </div>
+      <hr class="w3-opacity">
+      <!-- FORM ĐĂNG NHẬP (Chỉ còn 2 trường) -->
+      <div class="w3-section">
+        <label>Tên tài khoản</label>
+        <input class="w3-input w3-border" type="text" id="input-taiKhoan" required>
+      </div>
+      <div class="w3-section">
+        <label>Mật khẩu</label>
+        <input class="w3-input w3-border" type="password" id="input-matKhau" required>
+      </div>
+      
+      <button onclick="loginUser()" class="w3-button w3-duong1 w3-margin-bottom w3-margin-right w3-round"><i
+          class="fa fa-sign-in w3-margin-right"></i>Đăng nhập</button>
+      
+      <!-- Nút chuyển hướng sang trang đăng ký riêng biệt (ĐÃ SỬA href) -->
+      <a href="/contents/resigter.html" class="w3-button w3-duong3 w3-margin-bottom w3-round"><i
+          class="fa fa-user-plus w3-margin-right"></i>Đăng ký (Trang riêng)</a>
+    </div>
+
+    <footer class="w3-container w3-padding-32 w3-duong3">
+      <div id="about" class="w3-row-padding">
+        <div class="w3-third">
+          <h3>THÔNG TIN VỀ WEB:</h3>
+          <p>Trang web này được xây dựng như một dự án blog/mạng xã hội cá nhân.</p>
+        </div>
+
+        <div class="w3-third">
+          <h3>BÀI ĐĂNG GẦN ĐÂY</h3>
+          <ul class="w3-ul w3-hoverable">
+            <li class="w3-padding-16">
+              <img src="https://placehold.co/50x50/333/FFFFFF?text=B1" class="w3-left w3-margin-right" style="width:50px">
+              <span class="w3-large">Tin mới nhất</span><br>
+              <span>Về AI</span>
+            </li>
+            <li class="w3-padding-16">
+              <img src="https://placehold.co/50x50/999/FFFFFF?text=B2" class="w3-left w3-margin-right" style="width:50px">
+              <span class="w3-large">Góc review</span><br>
+              <span>Sản phẩm tech</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="w3-third">
+          <h3>TỪ KHÓA</h3>
+          <p>
+            <span class="w3-tag w3-duong1 w3-margin-bottom">Công nghệ</span> <span
+              class="w3-tag w3-duong1 w3-small w3-margin-bottom">AI</span> <span
+              class="w3-tag w3-duong1 w3-small w3-margin-bottom">Dev</span>
+            <span class="w3-tag w3-duong1 w3-small w3-margin-bottom">Design</span> <span
+              class="w3-tag w3-duong1 w3-small w3-margin-bottom">Lập trình</span> <span
+              class="w3-tag w3-duong1 w3-small w3-margin-bottom">Blog</span>
+            <span class="w3-tag w3-duong1 w3-small w3-margin-bottom">Thị trường</span> <span
+              class="w3-tag w3-duong1 w3-small w3-margin-bottom">Review</span>
+          </p>
+        </div>
+      </div>
+  </div>
+  </footer>
+  </div>
+
+  <script>
+      // Hàm hiển thị tên người dùng đã đăng nhập
+      window.onload = function() {
+          const user = localStorage.getItem("phiendangnhap");
+          if (user) {
+              document.getElementById("loggedInUser").textContent = user;
+          }
+      }
+  </script>
+  <script src="main.js"></script>
+  <script src="giaodien.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+.w3-duong1 {
+    background-color: #DC0000;
+    color: white;
+}
+
+.w3-duong2 {
+    background-color: #850000;
+    color: white;
+}
+
+.w3-duong3 {
+    background-color: #FFDB89;
+    color: black;
+}
+
+.w3-duong4 {
+    background-color: #FFF6C3;
+    color: black;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+
+.post-creator {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    margin-bottom: 20px;
+}
+
+#postContent {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.timeline {
+    padding-top: 20px;
+}
+
+.post {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.post-meta {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 5px;
+}
+
+/* -------------------------------------------------- */
+/* CSS MỚI CHO INDEX.HTML (Tính năng Đăng bài) */
+/* -------------------------------------------------- */
+/* Style cho ảnh xem trước */
+#imagePreviewContainer {
+    margin-top: 10px;
+    text-align: left;
+}
+
+#imagePreview {
+    max-width: 100px;
+    max-height: 100px;
+    display: none;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.post-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+/* Dùng float: right cho nút đăng bài */
+#postButton {
+    float: right;
+    background-color: #DC0000 !important;
+    /* w3-duong1 */
+    color: white !important;
+}
+
+/* Đảm bảo phần dưới nút đăng bài không bị tràn lên */
+.post-creator:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* -------------------------------------------------- */
+/* CSS MỚI CHO REGISTER.HTML (Trang Đăng ký) */
+/* -------------------------------------------------- */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #FFF6C3;
+    /* Màu nền w3-duong4 */
+}
+
+.register-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+.w3-duong1-btn {
+    background-color: #DC0000 !important;
+    color: white !important;
+}
+
+.w3-duong1-btn:hover {
+    background-color: #850000 !important;
+}
+
+.requirement-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.requirement-list li {
+    margin-bottom: 5px;
+}
+
+
+/* -------------------------------------------------- */
+/* CSS MỚI CHO BAIVIET.HTML (Bài viết chi tiết) */
+/* -------------------------------------------------- */
+.article-detail-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.article-image {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.article-content p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.back-button {
+    margin-bottom: 20px;
+    background-color: #555 !important;
+    color: white !important;
+}
